@@ -68,7 +68,7 @@ def display_menu(inventory: Inventory) -> None:
     is_running: bool = True
     while is_running:
         print("********************")
-        print("INVENTORY MANAGER")
+        print(" INVENTORY MANAGER")
         print("********************")
         print("1. Add Item")
         print("2. Remove Item")
